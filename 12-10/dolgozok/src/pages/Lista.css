@@ -1,0 +1,127 @@
+.table-container {
+    max-width: 1400px;
+    margin: 2rem auto;
+    background: white;
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 35px -8px rgba(0, 20, 40, 0.15);
+    padding: 2rem;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.table-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.table-header i {
+    font-size: 2.2rem;
+    color: #0d6efd;
+    background: #e7f1ff;
+    padding: 0.5rem;
+    border-radius: 1rem;
+}
+
+.table-header h2 {
+    margin: 0;
+    font-weight: 700;
+}
+
+.search-box {
+    max-width: 320px;
+    margin-left: auto;
+}
+
+.table thead th {
+    background: #0d6efd;
+    color: white;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+    border-color: #0b5ed7;
+}
+
+.table thead th:first-child {
+    border-top-left-radius: 0.6rem;
+}
+
+.table thead th:last-child {
+    border-top-right-radius: 0.6rem;
+}
+
+.table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f6ff;
+}
+
+.table tbody td {
+    vertical-align: middle;
+    font-size: 0.92rem;
+}
+
+.badge-aktiv {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.7rem;
+    border-radius: 1rem;
+}
+
+.btn-icon {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    padding: 0;
+    margin: 0 2px;
+    transition: all 0.15s ease;
+}
+
+.btn-icon:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+.btn-icon i {
+    font-size: 1rem;
+}
+
+.fizetes-cell {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: #198754;
+    white-space: nowrap;
+}
+
+.reszleg-badge {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.6rem;
+    border-radius: 0.5rem;
+}
+
+.table-responsive {
+    border-radius: 0.6rem;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.table-stats {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-top: 1rem;
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.table-stats i {
+    color: #0d6efd;
+    margin-right: 0.3rem;
+}
