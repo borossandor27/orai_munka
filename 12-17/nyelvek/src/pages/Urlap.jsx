@@ -35,7 +35,7 @@ export default function Urlap() {
 
         fetchData();
 
-    }, []); // a useEffect csak akkor fut le, ha a keresettId változik
+    }, []); // a useEffect csak betöltéskor fut le, ha a keresettId változása szükséges, akkor a [] helyett [keresettId]-t kellene használni
 
     async function kuldes(e) {
         e.preventDefault();
