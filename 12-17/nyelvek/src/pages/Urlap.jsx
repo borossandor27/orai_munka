@@ -1,5 +1,7 @@
 import {useState, useEffet} from 'react'
 
+const BASE_URL = 'http://localhost:3000/nyelvek'
+
 export default function Urlap() {
     const [formData, setFormData] = useState({
         id: '',
@@ -8,10 +10,25 @@ export default function Urlap() {
     }); // egyezzen meg a JSON objektum kulcsaival
 
 
-    function kuldes(e) {
+    async function kuldes(e) {
         e.preventDefault(); 
         console.log(formData);
+        await fetch(BASE_URL, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({"programozasiNyelv": formData.programozasiNyelv, "ev": formData.ev})
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log('Sikeres rögzítés:', data);
+        })
+        .catch(error => {
+            console.error('Hiba a rögzítés során:', error);
+        });
     }
+
     const handleChange = (e) => {
         const { name, value } = e.target;
         setFormData(prevState => ({
@@ -96,7 +113,7 @@ export default function Urlap() {
                                 <button type="reset" className="btn btn-outline-secondary">
                                     Mégse
                                 </button>
-                                <button type="submit" className="btn btn-outline-primary">
+                                <button type="submit" className="btn btn-outline-primary" onClick={kuldes}>
                                     Rögzítés
                                 </button>
                                 <button type="button" className="btn btn-outline-danger">
