@@ -56,6 +56,25 @@ export default function Urlap() {
             });
     }
 
+    async function torles(e) {
+        e.preventDefault();
+        console.log(formData);
+        await fetch(`${BASE_URL}/${formData.id}`, {
+            method: 'DELETE',
+            headers: {
+            }
+        })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Nem sikerült törölni az adatokat!');
+                }
+                console.log('Sikeres törlés');
+            })
+            .catch(error => {
+                console.error('Hiba a törlés során:', error);
+            });
+    }
+
     const handleChange = (e) => {
         const { name, value } = e.target;
         setFormData(prevState => ({
@@ -142,7 +161,7 @@ export default function Urlap() {
                                     <button type="submit" className="btn btn-outline-primary" onClick={kuldes}>
                                         Rögzítés
                                     </button>
-                                    <button type="button" className="btn btn-outline-danger">
+                                    <button type="button" className="btn btn-outline-danger" onClick={torles}>
                                         Törlés
                                     </button>
                                 </div>

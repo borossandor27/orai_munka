@@ -104,11 +104,6 @@
       "id": "21",
       "programozasiNyelv": "Rust",
       "ev": 2010
-    },
-    {
-      "programozasiNyelv": "kerszt",
-      "ev": "2011",
-      "id": "HkZ1Aqmzg6g"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
